@@ -45,7 +45,7 @@ const PrimeDealsSection = () => {
                                 <img className="w-100 rounded" src={deal.image_url} />
                                 <h1 className="mt-2 mb-2">{deal.style}</h1>
                                 <h1 className="text-xs mb-2">By {deal.brand}</h1>
-                                <div className="flex justify-between items-center mb-2">
+                                <div className="flex justify-between items-center mb-2 mr-6 md:mr-0">
                                     <h1 className="font-medium">RS {deal.price}/-</h1>
                                     <div className="flex items-center gap-2 text-white bg-blue-500 px-3 rounded">
                                         <button>{deal.rating}</button>

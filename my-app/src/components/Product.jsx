@@ -57,7 +57,7 @@ const Product = () => {
     return (
         <div className="md:px-30 px-5">
             <PrimeDealsSection/>
-            <div className="flex flex-col md:flex-row gap-10">
+            <div className="flex flex-col md:flex-row gap-10 md:mt-10">
                 <FlitersGroup className="md:w-1/4 order-1 md:order-1" onChangeCategory={onChangeCategory} onChangeRating = {onChangeRating} onFilterItems={onFilterItems} onChangeSearch={onChangeSearch} search={search} />
                 <div className="flex-1 order-2 md:order-2">
                 <ProductsHeader sortbyOptions={sortbyOptions} onChangeSort={onChangeSort} search={search} sort={sort} onChangeSearch={onChangeSearch} />
@@ -76,7 +76,7 @@ const Product = () => {
                             /> 
                         </div>
                     : 
-                        <ul className="grid md:grid-cols-3 gap-10 mt-5">
+                        <ul className="grid md:grid-cols-3 grid-cols-2 gap-10 mt-5">
                             {filteredProducts.map(product => <ProductCard key={product.id} items={product}/>)}</ul>
                 }
                 </div>

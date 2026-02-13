@@ -6,26 +6,26 @@ import Product from './components/Product'
 import NotFound from './components/NotFound'
 import ProtectedRoute from './components/ProtectedRoute'
 import ProductItemDetails from './components/ProductItemDetails'
-// import Header from './components/Header'
+import CartProvider from './context/CartProvider'
 
 function App() {
   return (
-    <>
-      <BrowserRouter>
+    <BrowserRouter>
         <Routes>
           <Route path='/login' element={<Login />} />
+            <Route element={<ProtectedRoute />}>
+              <Route path='/' element={<Home />} />
+              <Route path='/product' element={<Product />} />
 
-          <Route element={<ProtectedRoute />}>
-            <Route path='/' element={<Home />} />
-            <Route path='/cart' element={<Cart />} />
-            <Route path='/product' element={<Product />} />
-            <Route path='/products/:id' element={<ProductItemDetails />} />
-          </Route>
+              <Route element={<CartProvider />}>
+                <Route path='/products/:id' element={<ProductItemDetails />} />
+                <Route path='/cart' element={<Cart />} />
+              </Route>
+            </Route>
 
           <Route path='*' element={<NotFound />} />
         </Routes>
-      </BrowserRouter>
-    </>
+    </BrowserRouter>
   )
 }
 export default App

@@ -21,7 +21,7 @@ const Home = () => {
                     <p className="text-gray-400 text-lg mt-5 mb-5 md:mb-7 text-center md:text-left">Fashion is a dynamic cultural phenomenon, more than just clothes, reflecting personal identity, societal shifts, and artistic expression through style, trends, and aesthetics in clothing, accessories, and grooming, serving as both a form of self-expression and a huge global industry driven by creativity and the desire for newness. It's a way to communicate, adapt, and stand out, ranging from haute couture to everyday looks, influencing culture and the economy while evolving with technology and sustainability concerns. </p>
                     <button onClick={() => navigate('/product')} className="bg-[#0967d2] hidden md:block text-white px-3 py-0.5 rounded">Shop Now</button>
                     <div className="flex justify-center md:hidden mb-3">
-                        <button onClick={() => navigate('/product')} className="bg-[#0967d2] text-white px-3 py-0.5 rounded">Shop Now</button>
+                        <button onClick={() => navigate('/product')} className="bg-[#0967d2] text-white px-3 py-0.5 rounded cursor-pointer">Shop Now</button>
                     </div>
                 </div>
                 <img className="w-100 hidden md:block" src="https://assets.ccbp.in/frontend/react-js/nxt-trendz-home-img.png" />
